@@ -1,6 +1,10 @@
 import streamlit as st
 from chains.research_chain import ResearchOrchestrator
 import time
+from utils.logger import get_logger, log_info, log_error
+
+# Initialize logger
+logger = get_logger()
 
 # Page configuration
 st.set_page_config(
@@ -58,6 +62,7 @@ with st.container():
 # Research execution
 if research_button and query:
     st.session_state.research_complete = False
+    log_info(f"User initiated research: {query}")
     
     # Progress tracking
     progress_bar = st.progress(0)
@@ -77,6 +82,7 @@ if research_button and query:
         
         st.session_state.results = results
         st.session_state.research_complete = True
+        log_info("Research completed successfully")
         
         status_text.markdown("**✅ Research complete!**")
         time.sleep(1)

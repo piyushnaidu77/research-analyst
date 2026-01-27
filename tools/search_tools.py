@@ -1,9 +1,11 @@
 from langchain_tavily import TavilySearch
 from typing import List, Dict
 import os
+from utils.logger import get_logger
 
 class SearchTool:
     def __init__(self):
+        self.logger = get_logger()
         self.tavily = TavilySearch(
             max_results=5,
             api_key=os.getenv("TAVILY_API_KEY")
@@ -12,10 +14,15 @@ class SearchTool:
     def search(self, query: str) -> List[Dict]:
         """Perform web search and return results"""
         try:
+            self.logger.debug(f"Searching for: {query}")
             results = self.tavily.invoke({"query": query})
-            return results if isinstance(results, list) else []
+            results_list = results if isinstance(results, list) else []
+            
+            self.logger.log_search_query(query, len(results_list))
+            return results_list
+            
         except Exception as e:
-            print(f"Search error: {e}")
+            self.logger.error(f"Search failed for '{query}': {str(e)}")
             return []
     
     def format_results(self, results: List[Dict]) -> str:

@@ -1,0 +1,24 @@
+2026-01-26 22:20:42 - ResearchAgent - INFO - info:63 - User initiated research: Briefly describe the advantages of the new F1 regulations
+
+2026-01-26 22:20:43 - ResearchAgent - INFO - info:63 - ==================================================
+2026-01-26 22:20:43 - ResearchAgent - INFO - info:63 - RESEARCH PIPELINE STARTED: 'Briefly describe the advantages of the new F1 regulations
+'
+2026-01-26 22:20:43 - ResearchAgent - INFO - info:63 - ==================================================
+2026-01-26 22:20:43 - ResearchAgent - INFO - info:63 - Step 1: Planning research strategy
+2026-01-26 22:20:45 - ResearchAgent - INFO - info:63 - Step 2: Researching 5 questions
+2026-01-26 22:20:45 - ResearchAgent - DEBUG - debug:59 - Searching for: 1. What are the key changes introduced in the new F1 regulations compared to the previous ones?
+2026-01-26 22:20:46 - ResearchAgent - INFO - info:63 - Search Query: '1. What are the key changes introduced in the new F1 regulations compared to the previous ones?' - Results: 0
+2026-01-26 22:20:52 - ResearchAgent - DEBUG - debug:59 - Searching for: 2. How do the new regulations improve car performance and racing competitiveness?
+2026-01-26 22:20:54 - ResearchAgent - INFO - info:63 - Search Query: '2. How do the new regulations improve car performance and racing competitiveness?' - Results: 0
+2026-01-26 22:20:55 - ResearchAgent - DEBUG - debug:59 - Searching for: 3. In what ways do the new rules enhance safety for drivers and teams?
+2026-01-26 22:20:56 - ResearchAgent - INFO - info:63 - Search Query: '3. In what ways do the new rules enhance safety for drivers and teams?' - Results: 0
+2026-01-26 22:20:59 - ResearchAgent - DEBUG - debug:59 - Searching for: 4. How do the regulations impact the environmental sustainability of F1 racing?
+2026-01-26 22:21:01 - ResearchAgent - INFO - info:63 - Search Query: '4. How do the regulations impact the environmental sustainability of F1 racing?' - Results: 0
+2026-01-26 22:21:05 - ResearchAgent - DEBUG - debug:59 - Searching for: 5. What are the anticipated effects of the new regulations on fan engagement and the overall spectacle of F1 races?
+2026-01-26 22:21:07 - ResearchAgent - INFO - info:63 - Search Query: '5. What are the anticipated effects of the new regulations on fan engagement and the overall spectacle of F1 races?' - Results: 0
+2026-01-26 22:21:11 - ResearchAgent - INFO - info:63 - Step 3: Analyzing findings
+2026-01-26 22:21:59 - ResearchAgent - INFO - info:63 - Step 4: Writing report
+2026-01-26 22:22:11 - ResearchAgent - INFO - info:63 - Step 5: Reviewing and finalizing
+2026-01-26 22:22:42 - ResearchAgent - INFO - info:63 - RESEARCH PIPELINE SUCCESS - Duration: 119.14s
+2026-01-26 22:22:42 - ResearchAgent - INFO - info:63 - ==================================================
+2026-01-26 22:22:42 - ResearchAgent - INFO - info:63 - Research completed successfully
